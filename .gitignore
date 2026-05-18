@@ -1,0 +1,10 @@
+RestAssuredAutomation/
+RestAssuredExercise4f/
+RestAssuredFramework/
+BDDWithCucumber/
+LambdaTestPlaywright2/
+PracticalExercisesResAssured/
+target/
+.idea/
+*.class
+.env
