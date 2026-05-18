@@ -33,5 +33,6 @@ public class AddToCartTest extends BaseTest {
         cartPage.openCart();
         cartPage.clickShoppingIcon();
         cartPage.clickContinueShopping();
+        assertThat(page).hasURL("https://www.saucedemo.com/inventory.html");
     }
 }
