@@ -2,7 +2,6 @@ package pages;
 
 import com.microsoft.playwright.Page;
 
-import javax.swing.text.html.Option;
 
 public class ProductPage {
     private Page page;

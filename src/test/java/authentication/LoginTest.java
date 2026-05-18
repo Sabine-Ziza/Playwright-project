@@ -1,15 +1,10 @@
 package authentication;
 
 import base.BaseTest;
-import com.microsoft.playwright.Page;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 import pages.LoginPage;
-
 import static com.microsoft.playwright.assertions.PlaywrightAssertions.assertThat;
-import static org.testng.Assert.assertTrue;
 
 public class LoginTest extends BaseTest {
 

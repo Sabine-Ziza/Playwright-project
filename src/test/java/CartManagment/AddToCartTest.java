@@ -2,12 +2,10 @@ package CartManagment;
 
 import base.BaseTest;
 import com.microsoft.playwright.Locator;
-import org.testng.Assert;
 import org.testng.annotations.Test;
 import pages.CartPage;
 import pages.LoginPage;
 
-import static com.microsoft.playwright.assertions.PlaywrightAssertions.assertThat;
 import static org.testng.Assert.assertTrue;
 
 public class AddToCartTest extends BaseTest {
